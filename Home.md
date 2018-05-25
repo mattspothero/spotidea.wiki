@@ -1,2 +1,2 @@
 Welcome to the spotidea wiki!
-![](spotidea/parseFacilityRate.PNG)
+![](https://github.com/mattspothero/spotidea/blob/master/parseFacilityRate.PNG)
